@@ -5,4 +5,4 @@ pandas>=2.2,<4
 numpy>=1.26
 openpyxl>=3.1
 
-# akshare 会自带：requests、beautifulsoup4、lxml、html5lib、xlrd、tqdm、mini-racer、curl_cffi
+# akshare 会自带：requests、beautifulsoup4、lxml、html5lib、xlrd、tqdm、mini-racer、curl_cffi 
