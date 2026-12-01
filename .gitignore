@@ -1,0 +1,22 @@
+# 运行产物（都在 ASHARE_ROOT 下，不应提交）
+ashare/
+data/
+reports/
+out/
+_run_logs/
+data_archive/
+report_dir.txt
+*.xlsx
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

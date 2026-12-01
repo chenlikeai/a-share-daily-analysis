@@ -1,0 +1,8 @@
+# A股日常分析 —— Python 依赖
+# 已验证组合：Python 3.12 + pandas 3.0.1 + akshare 1.20.70
+akshare==1.20.70
+pandas>=2.2,<4
+numpy>=1.26
+openpyxl>=3.1
+
+# akshare 会自带：requests、beautifulsoup4、lxml、html5lib、xlrd、tqdm、mini-racer、curl_cffi
